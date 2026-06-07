@@ -1,0 +1,5 @@
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.0
+yacs>=0.1.8
+wandb>=0.16
