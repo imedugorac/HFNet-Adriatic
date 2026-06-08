@@ -66,7 +66,7 @@ pip install -r requirements.txt
 
 ## Data Preparation
 
-This code expects already-prepared `.pt` files for training, validation, testing, and extreme-event oversampling. A set of example files (domain: Adriatic Sea, tide-gauge station: Bakar) can be downloaded from this [link](https://zenodo.org/communities/smash/).
+This code expects already-prepared `.pt` files for training, validation, testing, and extreme-event oversampling. A set of example files (domain: Adriatic Sea, tide-gauge station: Bakar) can be downloaded from this [link](https://doi.org/10.5281/zenodo.20583597).
 
 The default config points to the following folders:
 
@@ -215,7 +215,7 @@ The 1-minute sea-level measurements at Bakar were obtained from the [Department 
 
 ## Funding
 
-<img src="figs/smash_logo.png" alt="SMASH logo" width="300">
+<img src="figs/smash_logo.png" alt="SMASH logo" width="500">
 
 This research has been fully supported by the European Union's Horizon Europe research and innovation programme under the Marie Skłodowska-Curie Postdoctoral Fellowship Programme, SMASH co-funded under the grant agreement No. 101081355. The SMASH project is co-funded by the Republic of Slovenia and the European Union from the European Regional Development Fund.
 
